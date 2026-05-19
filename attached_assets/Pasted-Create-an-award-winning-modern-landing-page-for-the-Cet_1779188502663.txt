@@ -1,0 +1,273 @@
+Create an award-winning modern landing page for the Cetaphil Cleanser collection inspired by the official Cetaphil website branding and colors, but redesigned with a much more modern, premium, interactive, and visually immersive experience.
+
+This is NOT an e-commerce website.
+
+Do NOT include:
+
+Add to Cart
+Buy Now
+Checkout
+Shopping Cart
+Wishlist
+Product Comparison
+Product Reviews
+Ratings
+Account/Login Features
+
+The page should focus entirely on product storytelling, skincare science, trust, and brand experience.
+
+Design Direction
+
+The visual style should combine:
+
+Official Cetaphil branding
+Apple product launch pages
+Stripe-level polish
+Linear-quality animations
+Modern SaaS visual hierarchy
+Premium skincare storytelling
+
+The website should feel:
+
+Clean
+Fresh
+Modern
+Scientific
+Trustworthy
+Premium
+Interactive
+
+Avoid:
+
+Generic medical website appearance
+Flat corporate layouts
+Basic blue-and-white designs
+Outdated card-based UI
+Color System
+
+Use an evolved version of Cetaphil's official palette.
+
+Primary:
+
+Cetaphil Blue (#009CDE)
+
+Secondary:
+
+Deep Blue (#005B9A)
+Cyan (#4CC9F0)
+
+Accent:
+
+Fresh Green (#4CAF50)
+Soft Purple (#8B5CF6)
+
+Neutrals:
+
+White (#FFFFFF)
+Off White (#F7FAFC)
+Light Gray (#EDF2F7)
+Dark Text (#1A202C)
+
+Instead of large flat blue backgrounds:
+
+Use:
+
+Mesh gradients
+Radial gradients
+Glass layers
+Dynamic lighting
+Depth effects
+Soft glows
+
+The page should feel bright and modern rather than overwhelmingly blue.
+
+Hero Section
+
+Full viewport cinematic hero section.
+
+Features:
+
+Real Cetaphil cleanser bottle image
+Floating animation
+Soft ambient glow behind product
+Dynamic lighting effects
+Floating particles
+Water-inspired motion graphics
+Interactive mouse movement
+Subtle parallax
+
+Headline:
+
+Gentle Care.
+Healthy Skin Every Day.
+
+Large premium typography.
+
+Animated word reveals.
+
+Smooth fade-in sequence.
+
+The product should feel like the hero of the page.
+
+Dynamic Product Showcase
+
+Create an interactive cleanser collection.
+
+Products:
+
+Gentle Skin Cleanser
+Oily Skin Cleanser
+Bright Healthy Radiance Cleanser
+
+When switching products:
+
+Product image transitions smoothly
+Background lighting changes
+Ambient glow changes
+Floating particles adapt color
+Smooth liquid transition animation
+Entire experience feels seamless
+
+Blue:
+
+Fresh hydration atmosphere
+
+Green:
+
+Clean refreshing atmosphere
+
+Purple:
+
+Bright radiance atmosphere
+Product Spotlight Experience
+
+Create an Apple-style storytelling section.
+
+As user scrolls:
+
+Product scales
+Camera-like zoom effects
+Features appear around bottle
+Dynamic spotlight follows product
+Soft reflections appear
+
+The bottle should feel alive and premium.
+
+Benefits Section
+
+Animated feature cards.
+
+Benefits:
+
+Dermatologist Recommended
+Soap Free Formula
+Hydrating Cleansing
+Sensitive Skin Friendly
+Maintains Skin Barrier
+Non-Comedogenic
+
+Cards should have:
+
+Glassmorphism
+Backdrop blur
+Hover glow
+Border animation
+Floating movement
+Ingredient & Science Story
+
+Premium storytelling section.
+
+Use:
+
+Split screen layouts
+Scroll animations
+Animated illustrations
+Floating ingredient particles
+Smooth transitions
+
+Explain:
+
+Skin barrier protection
+Hydration technology
+Gentle cleansing science
+
+Avoid long text blocks.
+
+Use visual storytelling.
+
+Statistics Section
+
+Animated counters.
+
+Examples:
+
+Trusted Worldwide
+Dermatologist Recommended
+Daily Skincare Essential
+
+Use:
+
+Number animations
+Glow effects
+Smooth reveals
+Scroll Animations
+
+Throughout the page:
+
+Fade-up reveals
+Scale transitions
+Blur-to-focus animations
+Parallax movement
+Floating elements
+Scroll-triggered storytelling
+
+Every section should feel connected.
+
+Advanced Effects
+
+Add:
+
+Dynamic mesh gradient background
+Floating bubbles
+Soft water ripples
+Mouse-following light effect
+Glassmorphism panels
+Subtle grain texture
+Light sweep animations
+Premium hover interactions
+Smooth section transitions
+
+Effects should be elegant and lightweight.
+
+Never flashy or distracting.
+
+Typography
+
+Use modern premium typography.
+
+Examples:
+
+Inter
+Satoshi
+Plus Jakarta Sans
+General Sans
+
+Requirements:
+
+Strong hierarchy
+Large hero text
+Spacious layout
+Clean readability
+Premium editorial feel
+Footer
+
+Minimal modern footer.
+
+Include:
+
+Brand information
+Product categories
+Skincare philosophy
+Social links
+
+No shopping functionality.

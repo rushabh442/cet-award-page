@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "RMhNBfaWTaXTerMKW1fzF"
+uri = "file://artifacts/cetaphil-landing/public/images/hero-bottle.png"
+type = "image"
+title = "Hero bottle"
+
+[[generated]]
+id = "6-TAjGm4X_YGURfxrLPPP"
+uri = "file://artifacts/cetaphil-landing/public/images/gentle-cleanser.png"
+type = "image"
+title = "Gentle Skin Cleanser"
+
+[[generated]]
+id = "vFjiVwwUCo3_n-Vd55qJU"
+uri = "file://artifacts/cetaphil-landing/public/images/oily-cleanser.png"
+type = "image"
+title = "Oily Skin Cleanser"
+
+[[generated]]
+id = "-RUMTyg6i1e7Mjoko_xw8"
+uri = "file://artifacts/cetaphil-landing/public/images/radiance-cleanser.png"
+type = "image"
+title = "Radiance Cleanser"
